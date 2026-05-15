@@ -8,6 +8,7 @@ const nunito = Nunito({
 	variable: '--font-nunito',
 	weight: ['400', '500', '600', '700', '800', '900'],
 });
+// (підключає шрифт Nunito)
 
 export const metadata: Metadata = {
 	title: 'Roman Cafe',
